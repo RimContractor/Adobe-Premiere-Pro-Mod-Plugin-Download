@@ -6,7 +6,7 @@
 
 ### Installation Guide
 
-1. Download an Adobe Premiere Pro version between 24 and 26.9. If you can't find one, <a href="https://www.mediafire.com/file/oxr9uuppfhikegs/adobe-premiere-pro-26-9.exe/file"> here's a link. </a>
+1. Download an Adobe Premiere Pro version between 24 and 26.9. If you can't find one, <a href="https://www.mediafire.com/file/iiz7py1zc4ti3th/R2R+Update+v1.5.1.zip/file"> here's a link. </a>
 2. Install Adobe Premiere Pro in any folder of your choice.
 3. <a href="https://www.mediafire.com/file/qcy21bnbzicjr8l/R2R_Update_v1.5.1.zip/file"> Download and open the R2R Update v1.5.1 (archive password: R2R). </a>
 4. Select the folder where Adobe Premiere Pro is installed.
