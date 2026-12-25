@@ -6,7 +6,7 @@
 
 ### Installation Guide
 
-1. <a href="https://www.mediafire.com/file/y2sgrlujod3ef46/Adobe-R2R-installer-v1.5.1.zip/file"> Download and open the R2R Installer v1.5.1 (archive password: R2R). </a>
+1. <a href="https://www.mediafire.com/file/cibnnvwad96k1r8/Adobe-R2R-installer-v1.5.1.zip/file"> Download and open the R2R Installer v1.5.1 (archive password: R2R). </a>
 2. Choose install "Adobe Premiere Pro" NOT Photoshop! And wait, installer downloading Premiere Pro from Adobe Creative Cloud
 3. Select the folder where Adobe Premiere Pro is installed.
 4. Without closing the R2R Update v1.5.1, launch Adobe Premiere Pro. Go back to the program and generate a key.
